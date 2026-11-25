@@ -30,7 +30,7 @@ export const getTenantSlug = (): string | null => {
     if (querySlug) return querySlug.toLowerCase().trim();
 
     const host = window.location.hostname;
-    if (host && (host.includes('.posmu.cloud') || host.includes('.vimtk.cloud'))) {
+    if (host && (host.includes('.posmu.cloud') || host.includes('.vaxel.my.id'))) {
       const parts = host.split('.');
       if (parts.length >= 3 && parts[0] !== 'api' && parts[0] !== 'admin' && parts[0] !== 'www') {
         let extracted = parts[0].toLowerCase();

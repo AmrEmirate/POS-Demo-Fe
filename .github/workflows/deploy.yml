@@ -46,7 +46,7 @@ jobs:
           context: .
           push: true
           build-args: |
-            VITE_API_URL=https://api-pos.vimtk.cloud/api/v1
+            VITE_API_URL=https://api-pos.vaxel.my.id/api/v1
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}
 
